@@ -4,15 +4,11 @@
 
 **Description:** Used an already existing dataset with songs in '.kern' format, preprocessed them and trained a model to generate melodies.
 
-## Table of Contents
 
-1. [Installation & Usage](#installation)
-2. [Features](#features)
-3. [Contributing](#contributing)
 
-## Installation & Usage
+## Prerequisites
 
-**Instructions:** Tensorflow, numpy and music21 required. Muse Score required to play the melodies as they are generated in '.midi' format
+Tensorflow, numpy and music21 required. Muse Score required to play the melodies as they are generated in '.midi' format
 
 
 
